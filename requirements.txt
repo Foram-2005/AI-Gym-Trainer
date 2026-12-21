@@ -1,5 +1,6 @@
 streamlit==1.54.0
 streamlit-webrtc==0.64.5
+pyarrow
 mediapipe==0.10.18
 opencv-python-headless==4.11.0.86
 pandas==2.2.3
